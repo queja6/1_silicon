@@ -1,0 +1,12 @@
+## 2026-12-15
+- **Did:** 
+  - Created conda env `qe` (conda-forge only): QE 7.6, ASE 3.30.0, Python 3.15.3
+  - Set up `1_silicon` repo 
+  - Downloaded Si pseudopotential: Si.upf, PseudoDojo NC SR PBE standard, v0.5 
+- **Notes:** 
+  - Python 3.15 is very new — if a package won't install later, try pinning python=3.13
+  - PseudoDojo Si cutoff hints (Ha) are: low 14, normal 18, high 24
+    - cutoff hints are an input for how detailed you want your plane waves
+    - essentially are your desired accuracy 
+- **Next:** 
+  - Write first pw.x input by hand
